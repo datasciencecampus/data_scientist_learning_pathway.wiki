@@ -1,4 +1,4 @@
-#Welcome to the Data Science Learning Pathway Homepage#
+# Welcome to the Data Science Learning Pathway Homepage
 
 Any questions about the pathway can be directed to the Data Science Network chair or the Capability Team in RDSA, SIA.
 
