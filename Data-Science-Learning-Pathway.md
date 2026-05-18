@@ -19,7 +19,7 @@ The 70-20-10 Model for Learning and Development is a commonly used formula to de
 Given this guide, readers can think of this roadmap as providing suggested learning for only 10% of your technical learning. This roadmap only covers the technical skills and does not cover civil service behaviours.
 
 ## Structure of the pathway
-The pathway is structured according to the [GDD role description for a data science](https://ddat-capability-framework.service.gov.uk/role/data-science).
+The pathway is structured according to the [GDD role description for a data science](https://ddat-capability-framework.service.gov.uk/role/data-scientist).
 
 The different levels of expertise are:
 
