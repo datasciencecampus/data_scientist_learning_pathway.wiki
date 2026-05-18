@@ -1,1 +1,9 @@
-Welcome to the data_scientist_learning_pathway wiki!
+#Welcome to the Data Science Learning Pathway Homepage#
+
+Any questions about the pathway can be directed to the Data Science Network chair or the Capability Team in RDSA, SIA.
+
+The purpose of this learning pathway is to be a place to find resources for learning core data science skills. These courses provide the foundational level of knowledge at each grade for the Data Science profession. If you have alternatives that you would like to share, please add them. The learning pathway is not:
+
+Project specific - project specific training should be managed by your team and treated as separate from the learning pathway.
+A brain dump - this is not a collection of 100 ways of how to learn git (as an example); it's curated list of reviewed material considered to be the most useful and relevant training.
+Reinventing the wheel - there are pathways and broad learning resources out there already, which cover more than one of the sub-topics we cover here, see for example [DAPCats Wiki](https://gitlab-app-l-01/DAP_CATS/cdp-guidance-wiki/-/wikis/home), [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx), [roadmap.sh](https://roadmap.sh/), [r/dataengineering](https://dataengineering.wiki/Learning+Resources), [Cloud Skills Boost](https://www.cloudskillsboost.google/paths/16), and the [DGO apprentice SharePoint](https://officenationalstatistics.sharepoint.com/sites/DataArchitectureStaCo/SitePages/Apprenticeship.aspx) which all contain lots of useful training links. There are a broad spectrum of data scientists in the ONS and some of the skills overlap with other professions, so we  recommend you use these existing resources. However, in this roadmap, we intend to collect learning resources that support expectations (at a baseline level) of an ONS data science. Any questions about the pathway can be directed to the Data Science Network chair or the Capability Team in RDSA, SIA.
