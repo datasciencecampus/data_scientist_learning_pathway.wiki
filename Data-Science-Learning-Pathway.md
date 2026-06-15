@@ -37,3 +37,7 @@ There are some [Pluralsight](https://app.pluralsight.com/library/) courses recom
 
 Keeping a CPD log
 A requirement for being part of the Government Digital and Data profession is to maintain your Continuous Professional Development (CPD). Keeping a log of this is a great way to ensure you’re fulfilling this. A CPD log can be a great basis for development chats in check-ins and is a great way to track progress towards your [personal development plan](https://learninghub.ons.gov.uk/course/view.php?id=1292). You can find a template [here](https://officenationalstatistics.sharepoint.com/:u:/r/sites/didatehu/SitePages/Government-Digital-and-Data-Continuous-Professional-Development-(CPD).aspx?csf=1&web=1&e=gWfnbP).
+
+
+##Communication
+[A fundamental of all activitiy](communication.md)
