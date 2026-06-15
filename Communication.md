@@ -53,9 +53,7 @@ This YouTube Chanel - [The Project Management Guide](https://www.youtube.com/@th
 * [Communicating risks](https://www.youtube.com/watch?v=JUlsm934at0)
 * [Working with and engaging stakeholders](https://www.youtube.com/watch?v=smLEGBxtRE0)
 * [Talking to customers](https://www.youtube.com/watch?v=nPPVPcvIQQc)
-
-[Blog Post: PACE - Graded Assertiveness](https://psychsafety.com/pace-graded-assertiveness/)
-
-[Pluralsight: Project Communications Management](https://app.pluralsight.com/library/courses/pmp-v6-project-communications-management/table-of-contents)
+* [Blog Post: PACE - Graded Assertiveness](https://psychsafety.com/pace-graded-assertiveness/)
+* [Pluralsight: Project Communications Management](https://app.pluralsight.com/library/courses/pmp-v6-project-communications-management/table-of-contents)
 
 
