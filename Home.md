@@ -40,4 +40,7 @@ A requirement for being part of the Government Digital and Data profession is to
 
 
 ##Communication
-[A fundamental of all activitiy](communication.md)
+[A fundamental of all activitiy](Communication.md)
+
+##Technical skills
+[Programming and build](Programming_and_build.md)
