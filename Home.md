@@ -44,3 +44,8 @@ A requirement for being part of the Government Digital and Data profession is to
 
 ##Technical skills
 [Programming and build](Programming_and_build.md)
+
+[Testing](testing.md)
+
+##Statistical skills
+[Statistics](statistics.md)
