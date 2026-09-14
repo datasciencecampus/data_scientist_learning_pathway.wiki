@@ -21,8 +21,18 @@ The table below shows which skill level each grade should be working at within t
 
 [Writing good unit tests in Python with Ease](https://mitches-got-glitches.medium.com/writing-good-unit-tests-in-python-with-ease-5fb6d7aa2b77) - starts with “why test”, then goes into details.
 
-Test driven development (TDD) is the fundamental testing paradigm employed throughout the ONS. There are lots of resources out there for TDD [IBM](https://developer.ibm.com/articles/5-steps-of-test-driven-development/).
+## Free Testing and Code Quality Resources
 
+* [Python Testing with pytest](https://docs.pytest.org/en/stable/getting-started.html) - Official getting-started guide and reference for the testing framework used at ONS.
+* [Real Python: Testing in Python](https://realpython.com/python-testing/) - Free practical tutorials covering pytest, test design, fixtures, and test-driven development.
+* [Cosmic Python](https://www.cosmicpython.com/book/preface.html) - Free online book showing how architecture and testability work together in Python systems.
+
+Test driven development (TDD) is the fundamental testing paradigm employed throughout the ONS. There are lots of resources out there for TDD [IBM](https://developer.ibm.com/articles/5-steps-of-test-driven-development/).
+## ONS-Specific Testing Resources
+
+[ONSdigital/ons-python-template](https://github.com/ONSdigital/ons-python-template) - Official ONS Python project template includes testing examples and pytest configuration following ONS standards.
+
+[GitHub: Ed's PyTest Examples](https://github.com/EdCussONS/pytest_examples) - Practical examples of pytest usage at ONS, including parameterized testing patterns.
 # Awareness
 
 There are many different ways to classify tests, with Unit tests forming a fundamental building block. Here are some blog posts that describe [different types of testing in Python](https://www.bitecode.dev/p/testing-with-python-part-5-the-different). At awareness level you should be able to run tests and recognise different kinds of tests, whilst learning how to write unit tests.

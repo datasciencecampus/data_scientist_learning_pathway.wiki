@@ -19,6 +19,13 @@ If you are looking for training that leads to [certification on GCP](https://clo
 
 For some general git training across a range of topics on Git and GitHub please see [GitHub Skills](https://skills.github.com/)
 
+## Free Python and Software Development Resources
+
+* [Python Tutorial](https://docs.python.org/3/tutorial/) - The official introduction to Python syntax, data structures, modules, and virtual environments.
+* [freeCodeCamp: Scientific Computing with Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/) - Free, practice-led exercises covering Python fundamentals and object-oriented programming.
+* [Real Python Tutorials](https://realpython.com/) - Free articles and examples covering Python programming, packaging, and development practices.
+* [Refactoring.Guru](https://refactoring.guru/design-patterns/python) - Free explanations of design patterns and refactoring techniques, useful from Working level onwards.
+
 # Awareness
 
 ## IDEs
@@ -48,6 +55,17 @@ At the ONS we use Git, along with GitHub and GitLab for version control. Version
 * [Learning Hub: Packaging and Documentation](https://learninghub.ons.gov.uk/course/view.php?id=1212) 
 * [Article: What is Git? Our beginner’s guide to version control](https://github.blog/developer-skills/programming-languages-and-frameworks/what-is-git-our-beginners-guide-to-version-control/)
 * [Learning Hub: Introduction to RAP](https://learninghub.ons.gov.uk/course/view.php?id=1236)
+* [ONSdigital/rdsa-utils](https://github.com/ONSdigital/rdsa-utils) - Open source library for consistent RAP development at ONS. Provides utilities for logging, validation, and common pipeline operations to support reproducible analytical work.
+
+## ONS GitHub Resources
+
+Several useful code templates and libraries are available in ONS GitHub repositories:
+
+* [ONSdigital/ons-python-template](https://github.com/ONSdigital/ons-python-template) - Official template for Python projects at ONS, following best practices for structure, testing, and documentation
+* [ONSdigital/rdsa-utils](https://github.com/ONSdigital/rdsa-utils) - RDSA (Research and Development Sampling and Analytics) utilities library providing consistent patterns and utilities for reproducible analytical pipeline (RAP) development across ONS. Includes functions for common data operations, validation, and logging.
+* [ONSdigital/de-utils](https://github.com/ONSdigital/de-utils) - Data engineering utility functions used across projects
+* [Data-Linkage/dlh_utils](https://github.com/Data-Linkage/dlh_utils) - Data cleaning and profiling utilities
+
 * [Learning Hub: Loops and Functions](https://learninghub.ons.gov.uk/course/view.php?id=1222)
 
 Unit testing is also an important part of pipeline building with Python. You can find more about this on the [[Testing]] page. 
@@ -69,13 +87,17 @@ There is a great series of YouTube videos where you can get a quick overview of 
 
 # Working
 
+## Comprehensive Python Course
+
+[CS50P: Introduction to Computer Science with Python](https://cs50.harvard.edu/python/2022/) - Excellent comprehensive course from Harvard covering fundamental programming concepts, libraries, data structures, and design patterns. All weeks are relevant; Week 5 covers unit testing, Week 8 covers OOP.
+
+## Python Development Patterns and Tools
+
 At working level you may already be familiar with some [Python design patterns](https://python-patterns.guide/) but for all the ones you are not familiar with you can use the link. 
 
 [Learning Hub: DataFrames, Manipulation and Cleaning](https://learninghub.ons.gov.uk/enrol/index.php?id=484)
 
 [Learning Hub: Introduction to Object Orientated Programming in Python](https://learninghub.ons.gov.uk/course/view.php?id=567)
-
-[CS50P: Week 8 OOP](https://cs50.harvard.edu/python/2022/weeks/8/)
 
 ## Pipelines
 

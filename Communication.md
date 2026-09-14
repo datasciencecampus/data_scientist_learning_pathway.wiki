@@ -27,21 +27,21 @@ For line management and leadership training have a look at the [line management 
 
 [Civil Service Learning: Planning and Implementing Change](https://learn.civilservice.gov.uk/courses/NSsk9vvwTh-u5kWkzncgxA)
 
-There are a lot of techniques in the line management tools that can be used to talk to stakeholders as well. Such as: 
+There are a lot of techniques in the line management tools that can be used to talk to stakeholders as well. Such as:
 * how to have difficult conversations,
 * active listening,
-* conflict resolution, 
+* conflict resolution,
 * alignment and getting buy-in,
 * emotional intelligence,
 * showing impact.
 
-## Creating Presentations, Reports and Posters
+## ONS-Specific Communication Resources
 
-[Learning Hub: Creating a Presentation](https://learninghub.ons.gov.uk/mod/scorm/player.php?a=182&currentorg=thrive_scorm&scoid=364)
+[Data Knowledge Hub: Communicating Data Findings](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx) - Best practices for communicating analysis and findings within ONS context.
 
-[Learning Hub: House style at ONS](https://learninghub.ons.gov.uk/course/view.php?id=833)
+[Learning Hub: House style at ONS](https://learninghub.ons.gov.uk/course/view.php?id=833) - Essential for creating communications that align with ONS standards.
 
-[Learning Hub: Writing for the Web](https://learninghub.ons.gov.uk/enrol/index.php?id=835)
+[Learning Hub: Writing for the Web](https://learninghub.ons.gov.uk/enrol/index.php?id=835) - Important for digital-first communication at ONS.
 
 [Making content accessible slide deck](https://officenationalstatistics.sharepoint.com/:p:/r/sites/digpub/DigPub/Content_design/9_Workshops/Making%20content%20accessible/Making%20content%20accessible.pptx?d=w3edcbd01fb1e467fbc02bb8bab0c725a&csf=1&web=1&e=Vkax44)
 
