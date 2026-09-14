@@ -27,6 +27,7 @@ flowchart LR
 
 ## On this page
 * [How to use this pathway](#how-to-use-this-pathway)
+* [Data Science Network](#data-science-network)
 * [Core skills](#core-skills)
 * [Free resources by proficiency level](#curated-free-resources-by-proficiency-level)
 * [Shared skills with other professions](#shared-skills-with-other-professions)
@@ -43,6 +44,12 @@ This pathway is:
 * **Curated** - a reviewed set of useful and relevant resources, rather than a catalogue of every possible course.
 * **Not project-specific** - project training should be managed by your team separately from this pathway.
 * **Connected** - it complements wider resources such as [DAPCats Wiki](https://gitlab-app-l-01/DAP_CATS/cdp-guidance-wiki/-/wikis/home), [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx), [roadmap.sh](https://roadmap.sh/), [r/dataengineering](https://dataengineering.wiki/Learning+Resources), and [Cloud Skills Boost](https://www.cloudskillsboost.google/paths/16).
+
+## Data Science Network
+
+The [ONS Data Science Network](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/ONS-Data-Science-network.aspx) is the community of practice for data scientists. It is a place to find network activities and further learning opportunities, including conferences, seminars, and other events.
+
+Join the [General channel of the ONS Data Science Network team](https://teams.microsoft.com/l/team/19%3AOkr-FR44FeAhurLNz_Hn_yBAi9LuUEHIgHpejzdXods1%40thread.tacv2/conversations?groupId=2570cdfe-25ac-46d4-acd0-d6fef44d5864&tenantId=078807bf-ce82-4688-bce0-0d811684dc46) for announcements, discussion, and information about upcoming activities.
 
 ## How to use this pathway
 
