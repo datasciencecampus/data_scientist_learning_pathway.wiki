@@ -46,12 +46,14 @@ This pathway is:
 * **Not project-specific** - project training should be managed by your team separately from this pathway.
 * **Connected** - it complements wider resources such as [DAPCats Wiki](https://gitlab-app-l-01/DAP_CATS/cdp-guidance-wiki/-/wikis/home), [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx), [roadmap.sh](https://roadmap.sh/), [r/dataengineering](https://dataengineering.wiki/Learning+Resources), and [Cloud Skills Boost](https://www.cloudskillsboost.google/paths/16).
 
+<a id="data-science-network"></a>
 ## Data Science Network
 
 The [ONS Data Science Network](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/ONS-Data-Science-network.aspx) is the community of practice for data scientists. It is a place to find network activities and further learning opportunities, including conferences, seminars, and other events.
 
 Join the [General channel of the ONS Data Science Network team](https://teams.microsoft.com/l/team/19%3AOkr-FR44FeAhurLNz_Hn_yBAi9LuUEHIgHpejzdXods1%40thread.tacv2/conversations?groupId=2570cdfe-25ac-46d4-acd0-d6fef44d5864&tenantId=078807bf-ce82-4688-bce0-0d811684dc46) for announcements, discussion, and information about upcoming activities.
 
+<a id="how-to-use-this-pathway"></a>
 ## How to use this pathway
 
 ## Remember the 70:20:10 split
@@ -85,6 +87,7 @@ A requirement for being part of the Government Digital and Data profession is to
 
 > **Tip:** If you are looking to upskill to Practitioner level, do not only use the Practitioner section on the relevant page. The General Resources section usually contains useful material too.
 
+<a id="core-skills"></a>
 ## Core Skills
 
 The pathway is structured around core data science skills, organised by proficiency level.
@@ -93,55 +96,58 @@ The pathway is structured around core data science skills, organised by proficie
 
 | Skill | Focus |
 | --- | --- |
-| [[Communication]] | Conveying technical and non-technical information to diverse stakeholders |
-| [[Programming]] | Writing, testing, and maintaining code for data analysis |
-| [[Testing]] | Ensuring the accuracy and quality of code and analysis |
-| [[Statistics]] | Applying mathematical and probabilistic methods to understand data |
+| [Communication](Communication) | Conveying technical and non-technical information to diverse stakeholders |
+| [Programming](Programming) | Writing, testing, and maintaining code for data analysis |
+| [Testing](Testing) | Ensuring the accuracy and quality of code and analysis |
+| [Statistics](Statistics) | Applying mathematical and probabilistic methods to understand data |
 
 ### Data work skills
 
 | Skill | Focus |
 | --- | --- |
-| [[Data Analysis and Synthesis]] | Examining, transforming, and interpreting data to uncover insights |
-| [[Data Visualization]] | Creating visual representations to communicate findings effectively |
-| [[Problem Resolution (Data)]] | Identifying and solving data-related challenges, including Agile working |
+| [Data Analysis and Synthesis](Data-analysis-and-synthesis) | Examining, transforming, and interpreting data to uncover insights |
+| [Data Visualization](Data-visualization) | Creating visual representations to communicate findings effectively |
+| [Problem Resolution (Data)](Problem-resolution-(data)) | Identifying and solving data-related challenges, including Agile working |
 
 ### Advanced analysis and emerging topics
 
 | Skill | Focus |
 | --- | --- |
-| [[Machine Learning]] | Developing algorithms and models for prediction and pattern discovery |
-| [[Experimental Design]] | Planning and conducting rigorous experiments to test hypotheses and evaluate impact |
-| [[Agentic Programming]] | Emerging specialist topic: developing autonomous AI systems and agents using large language models |
+| [Machine Learning](Machine-learning) | Developing algorithms and models for prediction and pattern discovery |
+| [Experimental Design](Experimental-design) | Planning and conducting rigorous experiments to test hypotheses and evaluate impact |
+| [Agentic Programming](Agentic-programming) | Emerging specialist topic: developing autonomous AI systems and agents using large language models |
 
+<a id="gdd-capability-alignment"></a>
 ## GDD Capability Alignment
 
 The pathway is organised around the current [GDD data scientist profile](https://ddat-capability-framework.service.gov.uk/role/data-scientist). The table below shows where each GDD capability is covered. The additional topic pages provide focused learning, while the existing technical pages provide supporting depth.
 
 | GDD capability | Pathway coverage |
 | --- | --- |
-| Applied maths, statistics and scientific practices | [[Statistics]], [[Data Analysis and Synthesis]], [[Data Visualization]], and [[Experimental Design]] |
-| Data engineering | [[Data Engineering]] |
-| Data ethics and privacy | [[Data Ethics and Privacy]] |
-| Data science innovation | [[Data Visualization]], [[Machine Learning]], and [[Agentic Programming]] |
-| Delivering business impact | [[Delivering Business Impact]] |
-| Developing data science capability | [[Developing Data Science Capability]] |
-| Programming and build (data science) | [[Programming]] and [[Testing]] |
-| Understanding product delivery | [[Understanding Product Delivery]] and [[Problem Resolution (Data)]] |
+| Applied maths, statistics and scientific practices | [Statistics](Statistics), [Data Analysis and Synthesis](Data-analysis-and-synthesis), [Data Visualization](Data-visualization), and [Experimental Design](Experimental-design) |
+| Data engineering | [Data Engineering](Data-engineering) |
+| Data ethics and privacy | [Data Ethics and Privacy](Data-ethics-and-privacy) |
+| Data science innovation | [Data Visualization](Data-visualization), [Machine Learning](Machine-learning), and [Agentic Programming](Agentic-programming) |
+| Delivering business impact | [Delivering Business Impact](Delivering-business-impact) |
+| Developing data science capability | [Developing Data Science Capability](Developing-data-science-capability) |
+| Programming and build (data science) | [Programming](Programming) and [Testing](Testing) |
+| Understanding product delivery | [Understanding Product Delivery](Understanding-product-delivery) and [Problem Resolution (Data)](Problem-resolution-(data)) |
 
+<a id="curated-free-resources-by-proficiency-level"></a>
 ## Curated Free Resources by Proficiency Level
 
 Use these as starting points for the formal-learning part of the pathway. They complement ONS-specific training and should be combined with supervised project work, code review, and feedback.
 
 | Level | Suggested starting resources |
 | --- | --- |
-| **Awareness** | [[Programming]]: [Python Tutorial](https://docs.python.org/3/tutorial/) and [GitHub Skills](https://skills.github.com/); [[Statistics]]: [Khan Academy Statistics and Probability](https://www.khanacademy.org/math/statistics-probability) and [Seeing Theory](https://seeing-theory.brown.edu/); [[Data Visualization]]: [From Data to Viz](https://www.data-to-viz.com/) |
-| **Working** | [[Programming]]: [CS50P](https://cs50.harvard.edu/python/2022/) and [freeCodeCamp Scientific Computing with Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/); [[Testing]]: [Real Python Testing](https://realpython.com/python-testing/); [[Data Visualization]]: [Kaggle Data Visualization](https://www.kaggle.com/learn/data-visualization) |
-| **Practitioner** | [[Data Analysis and Synthesis]]: [Kaggle Data Cleaning](https://www.kaggle.com/learn/data-cleaning) and [Splink](https://moj-analytical-services.github.io/splink/); [[Machine Learning]]: [Kaggle Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) and [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html); [[Experimental Design]]: [Causal Inference: The Mixtape](https://mixtape.scunning.com/) |
-| **Expert** | [[Machine Learning]]: [fast.ai](https://course.fast.ai/) and [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/); [[Statistics]]: [Forecasting: Principles and Practice](https://otexts.com/fpp3/); [[Data Visualization]]: [Visualization Curriculum](https://github.com/uwdata/visualization-curriculum) |
+| **Awareness** | [Programming](Programming): [Python Tutorial](https://docs.python.org/3/tutorial/) and [GitHub Skills](https://skills.github.com/); [Statistics](Statistics): [Khan Academy Statistics and Probability](https://www.khanacademy.org/math/statistics-probability) and [Seeing Theory](https://seeing-theory.brown.edu/); [Data Visualization](Data-visualization): [From Data to Viz](https://www.data-to-viz.com/) |
+| **Working** | [Programming](Programming): [CS50P](https://cs50.harvard.edu/python/2022/) and [freeCodeCamp Scientific Computing with Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/); [Testing](Testing): [Real Python Testing](https://realpython.com/python-testing/); [Data Visualization](Data-visualization): [Kaggle Data Visualization](https://www.kaggle.com/learn/data-visualization) |
+| **Practitioner** | [Data Analysis and Synthesis](Data-analysis-and-synthesis): [Kaggle Data Cleaning](https://www.kaggle.com/learn/data-cleaning) and [Splink](https://moj-analytical-services.github.io/splink/); [Machine Learning](Machine-learning): [Kaggle Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) and [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html); [Experimental Design](Experimental-design): [Causal Inference: The Mixtape](https://mixtape.scunning.com/) |
+| **Expert** | [Machine Learning](Machine-learning): [fast.ai](https://course.fast.ai/) and [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/); [Statistics](Statistics): [Forecasting: Principles and Practice](https://otexts.com/fpp3/); [Data Visualization](Data-visualization): [Visualization Curriculum](https://github.com/uwdata/visualization-curriculum) |
 
 Resource links are reviewed recommendations rather than requirements. Check accessibility, licensing, data-handling, and ONS policy requirements before using external platforms or uploading any work data.
 
+<a id="shared-skills-with-other-professions"></a>
 ## Shared Skills with Other Professions
 
 Several of these skills overlap with other data and digital professions. As such, some resources on this pathway have been taken from or aligned with other learning pathways:
@@ -154,6 +160,7 @@ Several of these skills overlap with other data and digital professions. As such
 
 If you are interested in related professions, please see the [Data Engineering Learning Pathway](../data%20engineering/data_engineer_learning_pathway.wiki/Home.md) and other professional development resources linked in the introduction above.
 
+<a id="key-ons-resources"></a>
 ## Key ONS Resources
 
 The following ONS-specific resources are referenced throughout this pathway and are essential for all data scientists:
