@@ -17,6 +17,26 @@ The table below shows which skill level each grade should be working at within t
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 **Skill level** |Awareness | Working | Practitioner | Expert | Expert 
 
+```mermaid
+flowchart LR
+	A[Awareness] --> W[Working] --> P[Practitioner] --> E[Expert]
+	classDef awareness fill:#E8F1FF,stroke:#3973B9,color:#17324D
+	classDef working fill:#E8F7EE,stroke:#3A8F5B,color:#163B25
+	classDef practitioner fill:#FFF4D6,stroke:#C68A00,color:#4A3500
+	classDef expert fill:#F5E8F7,stroke:#8B4C99,color:#3A2042
+	class A awareness
+	class W working
+	class P practitioner
+	class E expert
+```
+
+| Colour | Level | Typical emphasis |
+| --- | --- | --- |
+| Blue | **Awareness** | Understand the fundamentals |
+| Green | **Working** | Apply the skill with support |
+| Amber | **Practitioner** | Work independently and share knowledge |
+| Purple | **Expert** | Lead, guide, and set best practice |
+
 # General resources
 
 [PyTest](https://docs.pytest.org/en/stable/) is a commonly used testing library used in the ONS. There are plenty of how to guides and information on their website. 
@@ -35,11 +55,11 @@ Test driven development (TDD) is the fundamental testing paradigm employed throu
 [ONSdigital/ons-python-template](https://github.com/ONSdigital/ons-python-template) - Official ONS Python project template includes testing examples and pytest configuration following ONS standards.
 
 [GitHub: Ed's PyTest Examples](https://github.com/EdCussONS/pytest_examples) - Practical examples of pytest usage at ONS, including parameterized testing patterns.
-# Awareness
+# 🟦 Awareness
 
 There are many different ways to classify tests, with Unit tests forming a fundamental building block. Here are some blog posts that describe [different types of testing in Python](https://www.bitecode.dev/p/testing-with-python-part-5-the-different). At awareness level you should be able to run tests and recognise different kinds of tests, whilst learning how to write unit tests.
 
-# Working
+# 🟩 Working
 
 CS50P has been mentioned elsewhere in this learning roadmap. See [CS50P: Week 5 Unit Tests](https://cs50.harvard.edu/python/2022/weeks/5/) for an overview of error handling and PyTest.
 
@@ -57,7 +77,7 @@ Useful [PyTest command line options](https://adamj.eu/tech/2019/10/03/my-most-us
 
 Coverage reports with [pytest-cov](https://pytest-cov.readthedocs.io/en/latest/reporting.html)
 
-# Practitioner 
+# 🟨 Practitioner
 
 [Article: Five Advanced PyTest Fixture Patterns](https://www.inspiredpython.com/article/five-advanced-pytest-fixture-patterns)
 

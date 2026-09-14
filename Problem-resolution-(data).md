@@ -15,6 +15,26 @@ The table below shows which skill level each grade should be working at within t
 | ---- | ---- | ---- |---- | ---- | ---- |
 |Skill level| Awareness | Working | Practitioner | Practitioner | Expert |
 
+```mermaid
+flowchart LR
+	A[Awareness] --> W[Working] --> P[Practitioner] --> E[Expert]
+	classDef awareness fill:#E8F1FF,stroke:#3973B9,color:#17324D
+	classDef working fill:#E8F7EE,stroke:#3A8F5B,color:#163B25
+	classDef practitioner fill:#FFF4D6,stroke:#C68A00,color:#4A3500
+	classDef expert fill:#F5E8F7,stroke:#8B4C99,color:#3A2042
+	class A awareness
+	class W working
+	class P practitioner
+	class E expert
+```
+
+| Colour | Level | Typical emphasis |
+| --- | --- | --- |
+| Blue | **Awareness** | Understand the fundamentals |
+| Green | **Working** | Apply the skill with support |
+| Amber | **Practitioner** | Work independently and share knowledge |
+| Purple | **Expert** | Lead, guide, and set best practice |
+
 # General Resources
 
 ## Systematic Problem Solving
@@ -35,7 +55,7 @@ The table below shows which skill level each grade should be working at within t
 
 [Jira: Getting Started Guide](https://www.atlassian.com/software/jira/guides/getting-started/introduction#what-is-jira-software) - Most DGO teams use Jira for project management and issue tracking. Understanding Jira is essential for problem tracking and resolution.
 
-# Awareness
+# 🟦 Awareness
 
 ## Common Data Problems
 
@@ -55,7 +75,7 @@ The table below shows which skill level each grade should be working at within t
 
 [YouTube: The 5 Whys Technique](https://www.youtube.com/watch?v=p2tW_PYk8GI) - Simple but effective technique.
 
-# Working
+# 🟩 Working
 
 ## Debugging Data Issues
 
@@ -99,7 +119,7 @@ The table below shows which skill level each grade should be working at within t
 
 [Article: Memory Leaks in Python](https://towardsdatascience.com/memory-leaks-and-python-1a4a5a89e9b4) - Finding resource issues.
 
-# Practitioner
+# 🟨 Practitioner
 
 ## Advanced Root Cause Analysis
 
@@ -145,7 +165,7 @@ The table below shows which skill level each grade should be working at within t
 
 [Contract Testing for Data](https://docs.pact.foundation/) - Testing data contracts between components.
 
-# Expert
+# 🟪 Expert
 
 ## Leading Incident Response
 

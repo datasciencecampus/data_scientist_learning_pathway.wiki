@@ -15,6 +15,26 @@ The table below shows which skill level each grade should be working at within t
 | ---- | ---- | ---- |---- | ---- | ---- |
 |Skill level|Awareness|Working|Practitioner|Expert|Expert|
 
+```mermaid
+flowchart LR
+	A[Awareness] --> W[Working] --> P[Practitioner] --> E[Expert]
+	classDef awareness fill:#E8F1FF,stroke:#3973B9,color:#17324D
+	classDef working fill:#E8F7EE,stroke:#3A8F5B,color:#163B25
+	classDef practitioner fill:#FFF4D6,stroke:#C68A00,color:#4A3500
+	classDef expert fill:#F5E8F7,stroke:#8B4C99,color:#3A2042
+	class A awareness
+	class W working
+	class P practitioner
+	class E expert
+```
+
+| Colour | Level | Typical emphasis |
+| --- | --- | --- |
+| Blue | **Awareness** | Understand the fundamentals |
+| Green | **Working** | Apply the skill with support |
+| Amber | **Practitioner** | Work independently and share knowledge |
+| Purple | **Expert** | Lead, guide, and set best practice |
+
 On this page we address the following methods of communication: 
 
 * Requirements gathering and managing stakeholders - see also the Agile subsection of the [[Problem resolution (data)]]

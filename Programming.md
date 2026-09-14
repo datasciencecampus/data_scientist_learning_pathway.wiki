@@ -15,6 +15,26 @@ The table below shows which skill level each grade should be working at within t
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 **Skill level** |Awareness |Working |Practitioner |Expert |Expert 
 
+```mermaid
+flowchart LR
+	A[Awareness] --> W[Working] --> P[Practitioner] --> E[Expert]
+	classDef awareness fill:#E8F1FF,stroke:#3973B9,color:#17324D
+	classDef working fill:#E8F7EE,stroke:#3A8F5B,color:#163B25
+	classDef practitioner fill:#FFF4D6,stroke:#C68A00,color:#4A3500
+	classDef expert fill:#F5E8F7,stroke:#8B4C99,color:#3A2042
+	class A awareness
+	class W working
+	class P practitioner
+	class E expert
+```
+
+| Colour | Level | Typical emphasis |
+| --- | --- | --- |
+| Blue | **Awareness** | Understand the fundamentals |
+| Green | **Working** | Apply the skill with support |
+| Amber | **Practitioner** | Work independently and share knowledge |
+| Purple | **Expert** | Lead, guide, and set best practice |
+
 If you are looking for some beginners tutorials on using Python please have a look at [Data analysis and synthesis](https://github.com/MichaelaLawrenceONS/test_wiki/wiki/Data-analysis-and-synthesis) awareness.
 
 If you are looking for training that leads to [certification on GCP](https://cloud.google.com/learn/certification?hl=en) you may be able to take part in the Google Get Certified Program. 
@@ -28,7 +48,7 @@ For some general git training across a range of topics on Git and GitHub please 
 * [Real Python Tutorials](https://realpython.com/) - Free articles and examples covering Python programming, packaging, and development practices.
 * [Refactoring.Guru](https://refactoring.guru/design-patterns/python) - Free explanations of design patterns and refactoring techniques, useful from Working level onwards.
 
-# Awareness
+# 🟦 Awareness
 
 ## IDEs
 
@@ -87,7 +107,7 @@ There is a great series of YouTube videos where you can get a quick overview of 
 * [YouTube: Dataproc in a minute](https://www.youtube.com/watch?v=Jj6mp7Sam10)
 * [YouTube: Dataplex in a minute](https://www.youtube.com/watch?v=bbFeAt7cw1g)
 
-# Working
+# 🟩 Working
 
 ## Comprehensive Python Course
 
@@ -113,7 +133,7 @@ At working level you may already be familiar with some [Python design patterns](
 
 [Cloud Skills Boost (10 credits): Dev Apps with Cloud Functions](https://www.cloudskillsboost.google/course_templates/505?catalog_rank=%7B%22rank%22%3A10%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=25614368)
 
-# Practitioner 
+# 🟨 Practitioner
 
 [DAP CATS: Coding as a team](../../../anstanpi/CATS/Forms/AllItems.aspx?id=%2Fsites%2Fanstanpi%2FCATS%2FTraining%20and%20Guidance%2FRecorded%5Fpresentations%2FSpark%5Fat%5Fthe%5FONS%5FMarch%5F2022%2FCoding%20as%20a%20team%20%2D%20adopting%20best%20practice%20using%20Spark%2C%20R%2C%20Git%20and%20DAP&p=true&ct=1658139978159&or=Teams%2DHL&ga=1)
  

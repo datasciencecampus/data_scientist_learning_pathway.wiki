@@ -23,6 +23,26 @@ The table below shows which skill level each grade should be working at within t
 | ---- | ---- | ---- |---- | ---- | ---- |
 |Skill level| Awareness | Working | Practitioner | Expert | Expert |
 
+```mermaid
+flowchart LR
+	A[Awareness] --> W[Working] --> P[Practitioner] --> E[Expert]
+	classDef awareness fill:#E8F1FF,stroke:#3973B9,color:#17324D
+	classDef working fill:#E8F7EE,stroke:#3A8F5B,color:#163B25
+	classDef practitioner fill:#FFF4D6,stroke:#C68A00,color:#4A3500
+	classDef expert fill:#F5E8F7,stroke:#8B4C99,color:#3A2042
+	class A awareness
+	class W working
+	class P practitioner
+	class E expert
+```
+
+| Colour | Level | Typical emphasis |
+| --- | --- | --- |
+| Blue | **Awareness** | Understand the fundamentals |
+| Green | **Working** | Apply the skill with support |
+| Amber | **Practitioner** | Work independently and share knowledge |
+| Purple | **Expert** | Lead, guide, and set best practice |
+
 # General Resources
 
 ## Foundational Statistics Concepts
@@ -54,7 +74,7 @@ Statistical work at ONS must adhere to organisational standards and ethical prin
 * Consider impacts of statistical findings on different groups
 * See [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx) for ONS-specific statistical governance
 
-# Awareness
+# 🟦 Awareness
 
 ## Basic Probability and Distributions
 
@@ -72,7 +92,7 @@ Understanding probability and common distributions is essential for all statisti
 
 [Article: Exploratory Data Analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) - Overview of EDA concepts.
 
-# Working
+# 🟩 Working
 
 ## Hypothesis Testing
 
@@ -96,7 +116,7 @@ Understanding probability and common distributions is essential for all statisti
 
 [Article: Parametric vs Non-parametric Tests](https://www.scribbr.com/statistics/parametric-tests/) - When to use which test.
 
-# Practitioner
+# 🟨 Practitioner
 
 ## Bayesian Statistics
 
@@ -120,7 +140,7 @@ Understanding probability and common distributions is essential for all statisti
 
 [Statsmodels Documentation](https://www.statsmodels.org/) - Statistical modeling in Python.
 
-# Expert
+# 🟪 Expert
 
 ## Advanced Statistical Topics
 
