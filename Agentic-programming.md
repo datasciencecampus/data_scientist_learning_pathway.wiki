@@ -4,8 +4,8 @@ Agentic programming involves developing autonomous systems and AI agents that ca
 
 * **Awareness**: Show understanding of autonomous agents, LLMs, and basic agent architectures; understand when agentic approaches are appropriate.
 * **Working**: Build simple agents using LLM APIs, implement basic agent loops, and integrate tools with language models with guidance.
-* **Practitioner**: Design and implement complex multi-agent systems, optimize agent behavior, integrate with external services, and handle edge cases and failures.
-* **Expert**: Lead agentic AI strategy within the organization, design novel agent architectures, mentor colleagues, and evaluate emerging agentic frameworks and methodologies.
+* **Practitioner**: Design and implement complex multi-agent systems, optimise agent behaviour, integrate with external services, and handle edge cases and failures.
+* **Expert**: Lead agentic AI strategy within the organisation, design novel agent architectures, mentor colleagues, and evaluate emerging agentic frameworks and methodologies.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
@@ -203,12 +203,12 @@ Agentic programming draws on skills covered throughout this pathway:
 
 ## ONS Governance and Policy for AI Agents and LLMs
 
-**Important:** Before working with LLMs and autonomous agents at ONS, you must understand and comply with current organizational policies:
+**Important:** Before working with LLMs and autonomous agents at ONS, you must understand and comply with current organisational policies:
 
 * Review the [ONS AI Governance Guidance](https://officenationalstatistics.sharepoint.com/sites/onswiki) (check for current policies on LLM usage, approved vendors, and data handling)
 * Understand which LLM providers and tools are approved for use at ONS
 * Be aware of restrictions on data that can be sent to external LLM APIs
-* Document all agent behaviors, limitations, and potential risks
+* Document all agent behaviours, limitations, and potential risks
 * Ensure transparency about when users are interacting with autonomous systems
 * See [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx) for current guidance
 
@@ -221,6 +221,6 @@ Lead agentic AI practice through:
 * Conducting code reviews of agent systems
 * Teaching agentic AI concepts to colleagues
 * Evaluating new frameworks and LLM providers
-* Contributing to organizational AI strategy
+* Contributing to organisational AI strategy
 * Addressing governance and compliance for autonomous systems
-* Ensuring ethical and responsible use of AI agents across the organization
+* Ensuring ethical and responsible use of AI agents across the organisation

@@ -1,4 +1,4 @@
-The GDD framework describes Awarness, Working, Practitioner, and Expert levels for Programming and build (data science).
+The GDD framework describes Awareness, Working, Practitioner, and Expert levels for programming and build (data science).
 
 * [Awareness](#awareness): show a basic understanding of software development principles and can write simple scripts under supervision.
 * [Working](#working): write and test scripts, create basic models in one or more languages and collaborate on shared codebases, using a variety of methodologies

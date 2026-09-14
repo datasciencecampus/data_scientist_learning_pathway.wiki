@@ -17,7 +17,7 @@ On this page we address the following methods of communication:
 
 * Requirements gathering and managing stakeholders - see also the Agile subsection of the [[Problem resolution (data)]]
 * Presenting - including in reports, posters, and not just PowerPoints
-* Leadership and line management - including ONS specific training, see also [civil service behaviours](https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours)
+* Leadership and line management - including ONS-specific training; see also [Civil Service behaviours](https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours)
 
 # General resources
 

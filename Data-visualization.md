@@ -5,7 +5,7 @@ Data visualization involves creating visual representations of data to communica
 * **Awareness**: Show understanding of visualization principles, common chart types, and when to use different visualization approaches.
 * **Working**: Create effective visualizations using standard tools, select appropriate chart types for data, and design basic dashboards with guidance.
 * **Practitioner**: Design comprehensive visualization strategies, create interactive dashboards, optimize visual communication for different audiences, and understand visual design principles deeply.
-* **Expert**: Lead visualization strategy across projects, establish organizational visualization standards, mentor colleagues, and evaluate emerging visualization tools and techniques.
+* **Expert**: Lead visualisation strategy across projects, establish organisational visualisation standards, mentor colleagues, and evaluate emerging visualisation tools and techniques.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
@@ -74,7 +74,7 @@ The table below shows which skill level each grade should be working at within t
 
 [YouTube: Python Data Visualization](https://www.youtube.com/watch?v=OC8jVVUCxFE) - Practical walkthrough of visualization libraries.
 
-## Color Theory and Visual Design
+## Colour Theory and Visual Design
 
 [Article: Color in Data Visualization](https://blog.datawrapper.de/colors-for-data-vis-style-guides/) - Choosing effective colors.
 
@@ -182,9 +182,9 @@ All visualizations should be tested for accessibility and clarity with non-exper
 
 ## Responsible Visualization at ONS
 
-Visualization work at ONS must follow organizational standards:
+Visualisation work at ONS must follow organisational standards:
 * Follow [ONS House Style](https://learninghub.ons.gov.uk/course/view.php?id=833) for consistent branding and visual language
-* Use color schemes accessible to colorblind users (check with accessibility guidelines)
+* Use colour schemes accessible to colour-blind users (check with accessibility guidelines)
 * Ensure statistical findings are presented accurately without misleading visual manipulation
 * Document data sources, confidence intervals, and limitations clearly in accompanying text
 * Consider audience and context when choosing visualization type and complexity
@@ -192,7 +192,7 @@ Visualization work at ONS must follow organizational standards:
 ## Mentoring and Leadership
 
 Establish visualization excellence through:
-* Creating organizational visualization style guides
+* Creating organisational visualisation style guides
 * Conducting peer review of dashboards and visualizations
 * Teaching visualization design and best practices
 * Evaluating new visualization tools and libraries

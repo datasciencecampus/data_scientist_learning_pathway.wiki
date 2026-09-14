@@ -12,7 +12,7 @@ Experimental design builds on and connects to other key skills:
 * **Awareness**: Show understanding of experimental principles, the difference between observational and experimental studies, and common experimental designs.
 * **Working**: Design simple experiments, conduct A/B tests, analyze experimental results, and interpret findings with guidance.
 * **Practitioner**: Design complex experimental studies, balance statistical rigor with practical constraints, analyze complex experimental data, and communicate results to stakeholders.
-* **Expert**: Lead experimental strategy across projects, establish organizational experimental standards, mentor colleagues on experimental design, and evaluate novel methodologies.
+* **Expert**: Lead experimental strategy across projects, establish organisational experimental standards, mentor colleagues on experimental design, and evaluate novel methodologies.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
@@ -175,7 +175,7 @@ All experiments at ONS must be designed and conducted ethically:
 
 [Article: Large-Scale Experimentation at Tech Companies](https://engineering.linkedin.com/blog/2017/05/designing-experiments-for-heterogeneous-treatment-effects) - LinkedIn's approach to experiments.
 
-[Article: Scaling Experimentation Culture](https://hbr.harvard.edu/2018/03/the-value-of-experimentation) - Building experimentation into organizations.
+[Article: Scaling Experimentation Culture](https://hbr.harvard.edu/2018/03/the-value-of-experimentation) - Building experimentation into organisations.
 
 ## Bayesian Experimental Design
 
@@ -191,7 +191,7 @@ All experiments at ONS must be designed and conducted ethically:
 
 ## Establishing Experimentation Standards
 
-Develop organizational practice through:
+Develop organisational practice through:
 * Creating experimentation guidelines and playbooks
 * Establishing statistical standards and power requirements
 * Teaching experimental design principles

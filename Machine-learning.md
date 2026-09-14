@@ -5,7 +5,7 @@ Machine learning involves developing algorithms and models that learn patterns f
 * **Awareness**: Show understanding of machine learning fundamentals, different types of algorithms, and when machine learning is appropriate to use.
 * **Working**: Apply standard machine learning algorithms to datasets, perform model training and evaluation, and interpret results with guidance.
 * **Practitioner**: Independently design end-to-end machine learning solutions, select and tune appropriate algorithms, evaluate model performance rigorously, and understand trade-offs between approaches.
-* **Expert**: Lead complex machine learning projects, advance machine learning practices within the organization, mentor colleagues, and evaluate emerging techniques and architectures.
+* **Expert**: Lead complex machine learning projects, advance machine learning practices within the organisation, mentor colleagues, and evaluate emerging techniques and architectures.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
@@ -217,7 +217,7 @@ Machine Learning builds on foundational skills covered elsewhere in this pathway
 
 ## Governance and Responsible AI at ONS
 
-All machine learning work at ONS must adhere to organizational governance standards:
+All machine learning work at ONS must adhere to organisational governance standards:
 * Review ONS AI governance policies and ethical guidelines before implementing models
 * Ensure compliance with data protection and security standards
 * Document assumptions, limitations, and potential biases in models
@@ -243,4 +243,4 @@ Establish ML practice through:
 * Teaching ML concepts and techniques
 * Evaluating new ML tools and methodologies
 * Advising on appropriate use of ML in business contexts
-* Ensuring adherence to responsible AI principles and organizational governance
+* Ensuring adherence to responsible AI principles and organisational governance

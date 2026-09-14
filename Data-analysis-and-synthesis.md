@@ -3,9 +3,9 @@
 Data analysis and synthesis involves examining, transforming, and interpreting data to uncover patterns, insights, and evidence that inform decision-making. This includes exploratory data analysis, data cleaning, integration of multiple data sources, and communicating findings.
 
 * **Awareness**: Show understanding of data analysis fundamentals, basic data cleaning techniques, and how to interpret simple statistical summaries.
-* **Working**: Apply data analysis techniques to explore datasets, identify issues, perform basic transformations, and create summary visualizations with guidance.
+* **Working**: Apply data analysis techniques to explore datasets, identify issues, perform basic transformations, and create summary visualisations with guidance.
 * **Practitioner**: Independently conduct comprehensive analyses, design data synthesis strategies across multiple sources, evaluate data quality, and create robust analytical pipelines.
-* **Expert**: Lead complex analytical projects, establish organizational data analysis standards, mentor analysts, and advise on data-driven strategy and insights.
+* **Expert**: Lead complex analytical projects, establish organisational data analysis standards, mentor analysts, and advise on data-driven strategy and insights.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
@@ -144,4 +144,4 @@ Lead workshops on:
 * EDA techniques and workflows
 * Data integration patterns
 * Analytical problem-solving approaches
-* Establishing organizational data standards
+* Establishing organisational data standards

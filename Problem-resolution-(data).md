@@ -5,7 +5,7 @@ Problem resolution involves identifying, analyzing, and solving data-related pro
 * **Awareness**: Show understanding of problem-solving approaches, debugging techniques, and how to approach data-related issues systematically.
 * **Working**: Identify and resolve common data issues, debug code, troubleshoot data quality problems, and work effectively within Agile teams with guidance.
 * **Practitioner**: Lead problem-solving efforts, design solutions for complex data challenges, manage incident resolution, and mentor junior analysts on problem resolution.
-* **Expert**: Guide organizational problem resolution strategy, establish best practices for debugging and troubleshooting, mentor teams, and lead root cause analysis for critical issues.
+* **Expert**: Guide organisational problem resolution strategy, establish best practices for debugging and troubleshooting, mentor teams, and lead root cause analysis for critical issues.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
@@ -165,7 +165,7 @@ The table below shows which skill level each grade should be working at within t
 
 [Article: Data Quality Monitoring in Production](https://towardsdatascience.com/drifting-away-from-greatness-monitoring-data-and-model-drift-dc89f2649b05) - Detecting issues automatically.
 
-## Organizational Problem Resolution Strategy
+## Organisational Problem Resolution Strategy
 
 [Article: Building a Data Quality Culture](https://towardsdatascience.com/building-a-data-quality-culture-b57b22e48adb) - Systemic improvements.
 
@@ -178,5 +178,5 @@ Establish problem-solving excellence through:
 * Mentoring junior analysts on problem resolution
 * Developing incident response procedures
 * Building monitoring and alerting standards
-* Leading organizational problem-solving forums
+* Leading organisational problem-solving forums
 * Contributing to professional problem-solving discussions

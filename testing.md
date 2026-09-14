@@ -7,13 +7,13 @@ Testing involves ensuring that requirements have been fully met by using appropr
 [Practitioner](#practitioner): Manage the planning of system and tests, co-ordinating both functional and non-functional specifications
 provide advice and guidance on test planning. Identify process improvements and contribute to the definition of best practice.
 
-[Expert](#expert): Set guidance and advice on testings, including testing methodologies and paradigms.
+[Expert](#expert): Set guidance and advice on testing, including testing methodologies and paradigms.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
 **Grade** |Trainee Data Scientist (EO) |Associate Data Scientist (HEO) |Data Scientist (SEO) |Senior Data Scientist (G7) |Lead Data Scientist (G6)
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-**Skill level** |Awareness | Working | Practioner | Expert | Expert 
+**Skill level** |Awareness | Working | Practitioner | Expert | Expert 
 
 # General resources
 

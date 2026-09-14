@@ -13,7 +13,7 @@ Statistics is foundational to many other data science skills:
 * **Awareness**: Show understanding of fundamental statistical concepts, probability distributions, and the difference between descriptive and inferential statistics.
 * **Working**: Apply statistical methods to test hypotheses, perform descriptive analysis, and interpret results with guidance from more experienced practitioners.
 * **Practitioner**: Independently design and conduct rigorous statistical analyses, select appropriate methods for different data scenarios, and advise others on statistical approaches.
-* **Expert**: Lead statistical strategy across projects, mentor colleagues, advance statistical understanding within the organization, and evaluate novel statistical methodologies.
+* **Expert**: Lead statistical strategy across projects, mentor colleagues, advance statistical understanding within the organisation, and evaluate novel statistical methodologies.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
@@ -45,7 +45,7 @@ The table below shows which skill level each grade should be working at within t
 
 ## Responsible Use of Statistics at ONS
 
-Statistical work at ONS must adhere to organizational standards and ethical principles:
+Statistical work at ONS must adhere to organisational standards and ethical principles:
 * Follow [Code of Practice for Statistics](https://www.statisticsauthority.gov.uk/code-of-practice/) from the UK Statistics Authority
 * Ensure transparency about data sources, methods, and limitations
 * Document assumptions and potential biases in analyses
