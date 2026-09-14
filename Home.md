@@ -26,13 +26,13 @@ flowchart LR
 | 🟪 Purple | **Expert** | Lead, guide, and set best practice |
 
 ## On this page
-* [How to use this pathway](#how-to-use-this-pathway)
-* [Data Science Network](#data-science-network)
-* [Core skills](#core-skills)
-* [GDD capability alignment](#gdd-capability-alignment)
-* [Free resources by proficiency level](#curated-free-resources-by-proficiency-level)
-* [Shared skills with other professions](#shared-skills-with-other-professions)
-* [Key ONS resources](#key-ons-resources)
+* [How to use this pathway](Home#how-to-use-this-pathway)
+* [Data Science Network](Home#data-science-network)
+* [Core skills](Home#core-skills)
+* [GDD capability alignment](Home#gdd-capability-alignment)
+* [Free resources by proficiency level](Home#curated-free-resources-by-proficiency-level)
+* [Shared skills with other professions](Home#shared-skills-with-other-professions)
+* [Key ONS resources](Home#key-ons-resources)
 
 ---
 
