@@ -103,6 +103,10 @@ The table below shows which skill level each grade should be working at within t
 
 [Learning Hub: Data Integration Best Practices](https://learninghub.ons.gov.uk/course/view.php?id=550)
 
+[Splink Documentation](https://moj-analytical-services.github.io/splink/) - Open-source Python library for probabilistic record linkage, useful for linking records across datasets while avoiding the need for unique identifiers. Review data protection, disclosure control, and ONS governance requirements before using it with sensitive data.
+
+[Splink GitHub Repository](https://github.com/moj-analytical-services/splink) - Source code, examples, and issue tracking for the library.
+
 ## Complex Data Cleaning Pipelines
 
 [Article: Data Pipelines and Workflows](https://medium.com/swlh/data-pipeline-what-is-it-and-why-you-need-it-3691b89da764) - Building reproducible workflows.
