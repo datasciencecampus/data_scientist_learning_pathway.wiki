@@ -4,6 +4,8 @@
 
 Agentic programming involves developing autonomous systems and AI agents that can perceive their environment, make decisions, take actions, and adapt based on feedback. This includes working with large language models (LLMs), building agent frameworks, and creating systems that operate with minimal human intervention.
 
+> Agentic programming is an emerging specialist topic that complements the GDD data scientist capabilities. It is not a separately named capability in the current GDD data scientist profile.
+
 * **Awareness**: Show understanding of autonomous agents, LLMs, and basic agent architectures; understand when agentic approaches are appropriate.
 * **Working**: Build simple agents using LLM APIs, implement basic agent loops, and integrate tools with language models with guidance.
 * **Practitioner**: Design and implement complex multi-agent systems, optimise agent behaviour, integrate with external services, and handle edge cases and failures.
@@ -11,9 +13,9 @@ Agentic programming involves developing autonomous systems and AI agents that ca
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
-|Grade| Trainee Data Scientist (EO) | Associate Data Scientist (HEO) | Data Scientist (SEO) | Senior Data Scientist (G7) | Lead Data Scientist (G6) |
-| ---- | ---- | ---- |---- | ---- | ---- |
-|Skill level| Awareness | Awareness | Working | Practitioner | Expert |
+| GDD role level | Trainee | Associate | Data scientist | Principal | Lead | Head |
+| --- | --- | --- | --- | --- | --- | --- |
+| Typical skill level | Awareness | Working | Practitioner | Practitioner | Expert | Expert |
 
 ```mermaid
 flowchart LR

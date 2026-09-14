@@ -29,6 +29,7 @@ flowchart LR
 * [How to use this pathway](#how-to-use-this-pathway)
 * [Data Science Network](#data-science-network)
 * [Core skills](#core-skills)
+* [GDD capability alignment](#gdd-capability-alignment)
 * [Free resources by proficiency level](#curated-free-resources-by-proficiency-level)
 * [Shared skills with other professions](#shared-skills-with-other-professions)
 * [Key ONS resources](#key-ons-resources)
@@ -105,13 +106,28 @@ The pathway is structured around core data science skills, organised by proficie
 | [[Data Visualization]] | Creating visual representations to communicate findings effectively |
 | [[Problem Resolution (Data)]] | Identifying and solving data-related challenges, including Agile working |
 
-### Advanced analysis and modelling
+### Advanced analysis and emerging topics
 
 | Skill | Focus |
 | --- | --- |
 | [[Machine Learning]] | Developing algorithms and models for prediction and pattern discovery |
 | [[Experimental Design]] | Planning and conducting rigorous experiments to test hypotheses and evaluate impact |
-| [[Agentic Programming]] | Developing autonomous AI systems and agents using large language models |
+| [[Agentic Programming]] | Emerging specialist topic: developing autonomous AI systems and agents using large language models |
+
+## GDD Capability Alignment
+
+The pathway is organised around the current [GDD data scientist profile](https://ddat-capability-framework.service.gov.uk/role/data-scientist). The table below shows where each GDD capability is covered. The additional topic pages provide focused learning, while the existing technical pages provide supporting depth.
+
+| GDD capability | Pathway coverage |
+| --- | --- |
+| Applied maths, statistics and scientific practices | [[Statistics]], [[Data Analysis and Synthesis]], [[Data Visualization]], and [[Experimental Design]] |
+| Data engineering | [[Data Engineering]] |
+| Data ethics and privacy | [[Data Ethics and Privacy]] |
+| Data science innovation | [[Data Visualization]], [[Machine Learning]], and [[Agentic Programming]] |
+| Delivering business impact | [[Delivering Business Impact]] |
+| Developing data science capability | [[Developing Data Science Capability]] |
+| Programming and build (data science) | [[Programming]] and [[Testing]] |
+| Understanding product delivery | [[Understanding Product Delivery]] and [[Problem Resolution (Data)]] |
 
 ## Curated Free Resources by Proficiency Level
 

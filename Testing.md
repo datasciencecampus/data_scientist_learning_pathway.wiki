@@ -13,9 +13,9 @@ provide advice and guidance on test planning. Identify process improvements and 
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
 
-**Grade** |Trainee Data Scientist (EO) |Associate Data Scientist (HEO) |Data Scientist (SEO) |Senior Data Scientist (G7) |Lead Data Scientist (G6)
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-**Skill level** |Awareness | Working | Practitioner | Expert | Expert 
+| GDD role level | Trainee | Associate | Data scientist | Principal | Lead | Head |
+| --- | --- | --- | --- | --- | --- | --- |
+| Typical skill level | Awareness | Working | Practitioner | Expert | Expert | Expert |
 
 ```mermaid
 flowchart LR
