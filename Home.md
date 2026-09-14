@@ -25,15 +25,6 @@ flowchart LR
 | 🟨 Amber | **Practitioner** | Work independently and share knowledge |
 | 🟪 Purple | **Expert** | Lead, guide, and set best practice |
 
-## On this page
-* [How to use this pathway](Home#how-to-use-this-pathway)
-* [Data Science Network](Home#data-science-network)
-* [Core skills](Home#core-skills)
-* [GDD capability alignment](Home#gdd-capability-alignment)
-* [Free resources by proficiency level](Home#curated-free-resources-by-proficiency-level)
-* [Shared skills with other professions](Home#shared-skills-with-other-professions)
-* [Key ONS resources](Home#key-ons-resources)
-
 ---
 
 ## About this pathway
@@ -46,14 +37,12 @@ This pathway is:
 * **Not project-specific** - project training should be managed by your team separately from this pathway.
 * **Connected** - it complements wider resources such as [DAPCats Wiki](https://gitlab-app-l-01/DAP_CATS/cdp-guidance-wiki/-/wikis/home), [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx), [roadmap.sh](https://roadmap.sh/), [r/dataengineering](https://dataengineering.wiki/Learning+Resources), and [Cloud Skills Boost](https://www.cloudskillsboost.google/paths/16).
 
-<a id="data-science-network"></a>
 ## Data Science Network
 
 The [ONS Data Science Network](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/ONS-Data-Science-network.aspx) is the community of practice for data scientists. It is a place to find network activities and further learning opportunities, including conferences, seminars, and other events.
 
 Join the [General channel of the ONS Data Science Network team](https://teams.microsoft.com/l/team/19%3AOkr-FR44FeAhurLNz_Hn_yBAi9LuUEHIgHpejzdXods1%40thread.tacv2/conversations?groupId=2570cdfe-25ac-46d4-acd0-d6fef44d5864&tenantId=078807bf-ce82-4688-bce0-0d811684dc46) for announcements, discussion, and information about upcoming activities.
 
-<a id="how-to-use-this-pathway"></a>
 ## How to use this pathway
 
 ## Remember the 70:20:10 split
@@ -87,7 +76,6 @@ A requirement for being part of the Government Digital and Data profession is to
 
 > **Tip:** If you are looking to upskill to Practitioner level, do not only use the Practitioner section on the relevant page. The General Resources section usually contains useful material too.
 
-<a id="core-skills"></a>
 ## Core Skills
 
 The pathway is structured around core data science skills, organised by proficiency level.
@@ -117,7 +105,6 @@ The pathway is structured around core data science skills, organised by proficie
 | [Experimental Design](Experimental-design) | Planning and conducting rigorous experiments to test hypotheses and evaluate impact |
 | [Agentic Programming](Agentic-programming) | Emerging specialist topic: developing autonomous AI systems and agents using large language models |
 
-<a id="gdd-capability-alignment"></a>
 ## GDD Capability Alignment
 
 The pathway is organised around the current [GDD data scientist profile](https://ddat-capability-framework.service.gov.uk/role/data-scientist). The table below shows where each GDD capability is covered. The additional topic pages provide focused learning, while the existing technical pages provide supporting depth.
@@ -133,7 +120,6 @@ The pathway is organised around the current [GDD data scientist profile](https:/
 | Programming and build (data science) | [Programming](Programming) and [Testing](Testing) |
 | Understanding product delivery | [Understanding Product Delivery](Understanding-product-delivery) and [Problem Resolution (Data)](Problem-resolution-(data)) |
 
-<a id="curated-free-resources-by-proficiency-level"></a>
 ## Curated Free Resources by Proficiency Level
 
 Use these as starting points for the formal-learning part of the pathway. They complement ONS-specific training and should be combined with supervised project work, code review, and feedback.
@@ -147,7 +133,6 @@ Use these as starting points for the formal-learning part of the pathway. They c
 
 Resource links are reviewed recommendations rather than requirements. Check accessibility, licensing, data-handling, and ONS policy requirements before using external platforms or uploading any work data.
 
-<a id="shared-skills-with-other-professions"></a>
 ## Shared Skills with Other Professions
 
 Several of these skills overlap with other data and digital professions. As such, some resources on this pathway have been taken from or aligned with other learning pathways:
@@ -160,7 +145,6 @@ Several of these skills overlap with other data and digital professions. As such
 
 If you are interested in related professions, please see the [Data Engineering Learning Pathway](../data%20engineering/data_engineer_learning_pathway.wiki/Home.md) and other professional development resources linked in the introduction above.
 
-<a id="key-ons-resources"></a>
 ## Key ONS Resources
 
 The following ONS-specific resources are referenced throughout this pathway and are essential for all data scientists:
