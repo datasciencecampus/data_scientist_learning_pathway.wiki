@@ -55,6 +55,7 @@ flowchart LR
 
 [Jira: Getting Started Guide](https://www.atlassian.com/software/jira/guides/getting-started/introduction#what-is-jira-software) - Most DGO teams use Jira for project management and issue tracking. Understanding Jira is essential for problem tracking and resolution.
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## Common Data Problems
@@ -75,6 +76,7 @@ flowchart LR
 
 [YouTube: The 5 Whys Technique](https://www.youtube.com/watch?v=p2tW_PYk8GI) - Simple but effective technique.
 
+<a id="working"></a>
 # 🟩 Working
 
 ## Debugging Data Issues
@@ -119,6 +121,7 @@ flowchart LR
 
 [Article: Memory Leaks in Python](https://towardsdatascience.com/memory-leaks-and-python-1a4a5a89e9b4) - Finding resource issues.
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 ## Advanced Root Cause Analysis
@@ -165,6 +168,7 @@ flowchart LR
 
 [Contract Testing for Data](https://docs.pact.foundation/) - Testing data contracts between components.
 
+<a id="expert"></a>
 # 🟪 Expert
 
 ## Leading Incident Response

@@ -65,6 +65,7 @@ Agentic programming draws on skills covered throughout this pathway:
 * **[[Testing]]** - Comprehensive testing critical for autonomous systems; edge cases can be dangerous
 * **[[Data Analysis and Synthesis]]** - Understanding data formats, validation, and quality matters for agent inputs/outputs
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## Large Language Model Fundamentals
@@ -103,6 +104,7 @@ Agentic programming draws on skills covered throughout this pathway:
 
 [YouTube: Prompt Engineering Fundamentals](https://www.youtube.com/watch?v=dGF6lNyVD-k) - Core techniques explained.
 
+<a id="working"></a>
 # 🟩 Working
 
 ## LLM API Integration
@@ -143,6 +145,7 @@ Agentic programming draws on skills covered throughout this pathway:
 
 [Tutorial: Building Search-enabled Agents](https://blog.langchain.dev/web-search-agent/) - Agents with external data retrieval.
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 ## Advanced Agent Architectures
@@ -191,6 +194,7 @@ Agentic programming draws on skills covered throughout this pathway:
 
 [Article: Agent Guardrails and Constraints](https://towardsdatascience.com/putting-guardrails-on-large-language-models-a5c16b9d3e6e) - Controlling agent behavior.
 
+<a id="expert"></a>
 # 🟪 Expert
 
 ## Research and Novel Approaches

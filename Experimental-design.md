@@ -67,6 +67,7 @@ All experiments at ONS must be designed and conducted ethically:
 * Document assumptions, limitations, and conflicts of interest
 * See [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx) for current ONS experimental governance guidance
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## Observational vs Experimental Studies
@@ -91,6 +92,7 @@ All experiments at ONS must be designed and conducted ethically:
 
 [Article: Common Experimental Pitfalls](https://www.khanacademy.org/math/ap-statistics/ap-study-design/experimental-design-ap/a/experimental-design-scenarios) - Mistakes to avoid.
 
+<a id="working"></a>
 # 🟩 Working
 
 ## Designing A/B Tests
@@ -135,6 +137,7 @@ All experiments at ONS must be designed and conducted ethically:
 
 [Article: How to Report A/B Test Results](https://www.optimizely.com/optimization-glossary/ab-test-report/) - Effective communication of findings.
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 ## Advanced Experimental Designs
@@ -183,6 +186,7 @@ All experiments at ONS must be designed and conducted ethically:
 
 [Article: Power Analysis for Complex Designs](https://towardsdatascience.com/power-analysis-for-research-design-73d9845b1fe5) - Advanced power calculations.
 
+<a id="expert"></a>
 # 🟪 Expert
 
 ## Advanced Causal Methods

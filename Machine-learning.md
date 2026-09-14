@@ -67,6 +67,7 @@ Machine Learning builds on foundational skills covered elsewhere in this pathway
 * **[[Experimental Design]]** - ML validation approaches (train/test splits, cross-validation) are experimental techniques
 * **[[Programming]]** - Solid Python foundations are prerequisite before learning ML frameworks
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## Machine Learning Fundamentals
@@ -101,6 +102,7 @@ Machine Learning builds on foundational skills covered elsewhere in this pathway
 
 [Article: When Machine Learning Fails](https://martinfowler.com/articles/designingMLsystems.html) - Understanding ML limitations and when simpler approaches are better.
 
+<a id="working"></a>
 # 🟩 Working
 
 ## Supervised Learning: Classification
@@ -149,6 +151,7 @@ Machine Learning builds on foundational skills covered elsewhere in this pathway
 
 [Article: Training ML Models](https://github.com/google/eng-practices/blob/master/ml/machine-learning-practices.md) - Google's ML engineering practices.
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 ## Feature Engineering and Selection
@@ -199,6 +202,7 @@ Machine Learning builds on foundational skills covered elsewhere in this pathway
 
 [Article: ML System Design](https://ml-system-design-pattern.readthedocs.io/) - Designing production ML systems.
 
+<a id="expert"></a>
 # 🟪 Expert
 
 ## Advanced Deep Learning Architectures

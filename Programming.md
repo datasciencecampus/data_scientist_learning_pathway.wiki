@@ -5,6 +5,7 @@ The GDD framework describes Awareness, Working, Practitioner, and Expert levels 
 * [Awareness](#awareness): show a basic understanding of software development principles and can write simple scripts under supervision.
 * [Working](#working): write and test scripts, create basic models in one or more languages and collaborate on shared codebases, using a variety of methodologies
 * [Practitioner](#practitioner): write moderate to complex programs, scripts and show a good understanding of testing methodologies and how to deploy code.
+<a id="expert"></a>
 * [Expert](#expert): write complex programs and scripts, seek to make code open source where appropriate, supervise junior analysts and set coding standards for your team
 understand software architecture and how to write efficient, optimised code and be able to perform user testing on products prior to launch.
 
@@ -48,6 +49,7 @@ For some general git training across a range of topics on Git and GitHub please 
 * [Real Python Tutorials](https://realpython.com/) - Free articles and examples covering Python programming, packaging, and development practices.
 * [Refactoring.Guru](https://refactoring.guru/design-patterns/python) - Free explanations of design patterns and refactoring techniques, useful from Working level onwards.
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## IDEs
@@ -107,6 +109,7 @@ There is a great series of YouTube videos where you can get a quick overview of 
 * [YouTube: Dataproc in a minute](https://www.youtube.com/watch?v=Jj6mp7Sam10)
 * [YouTube: Dataplex in a minute](https://www.youtube.com/watch?v=bbFeAt7cw1g)
 
+<a id="working"></a>
 # 🟩 Working
 
 ## Comprehensive Python Course
@@ -133,6 +136,7 @@ At working level you may already be familiar with some [Python design patterns](
 
 [Cloud Skills Boost (10 credits): Dev Apps with Cloud Functions](https://www.cloudskillsboost.google/course_templates/505?catalog_rank=%7B%22rank%22%3A10%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=25614368)
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 [DAP CATS: Coding as a team](../../../anstanpi/CATS/Forms/AllItems.aspx?id=%2Fsites%2Fanstanpi%2FCATS%2FTraining%20and%20Guidance%2FRecorded%5Fpresentations%2FSpark%5Fat%5Fthe%5FONS%5FMarch%5F2022%2FCoding%20as%20a%20team%20%2D%20adopting%20best%20practice%20using%20Spark%2C%20R%2C%20Git%20and%20DAP&p=true&ct=1658139978159&or=Teams%2DHL&ga=1)

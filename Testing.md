@@ -9,6 +9,7 @@ Testing involves ensuring that requirements have been fully met by using appropr
 [Practitioner](#practitioner): Manage the planning of system and tests, co-ordinating both functional and non-functional specifications
 provide advice and guidance on test planning. Identify process improvements and contribute to the definition of best practice.
 
+<a id="expert"></a>
 [Expert](#expert): Set guidance and advice on testing, including testing methodologies and paradigms.
 
 The table below shows which skill level each grade should be working at within three to six months of starting a new role.
@@ -55,10 +56,12 @@ Test driven development (TDD) is the fundamental testing paradigm employed throu
 [ONSdigital/ons-python-template](https://github.com/ONSdigital/ons-python-template) - Official ONS Python project template includes testing examples and pytest configuration following ONS standards.
 
 [GitHub: Ed's PyTest Examples](https://github.com/EdCussONS/pytest_examples) - Practical examples of pytest usage at ONS, including parameterized testing patterns.
+<a id="awareness"></a>
 # 🟦 Awareness
 
 There are many different ways to classify tests, with Unit tests forming a fundamental building block. Here are some blog posts that describe [different types of testing in Python](https://www.bitecode.dev/p/testing-with-python-part-5-the-different). At awareness level you should be able to run tests and recognise different kinds of tests, whilst learning how to write unit tests.
 
+<a id="working"></a>
 # 🟩 Working
 
 CS50P has been mentioned elsewhere in this learning roadmap. See [CS50P: Week 5 Unit Tests](https://cs50.harvard.edu/python/2022/weeks/5/) for an overview of error handling and PyTest.
@@ -77,6 +80,7 @@ Useful [PyTest command line options](https://adamj.eu/tech/2019/10/03/my-most-us
 
 Coverage reports with [pytest-cov](https://pytest-cov.readthedocs.io/en/latest/reporting.html)
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 [Article: Five Advanced PyTest Fixture Patterns](https://www.inspiredpython.com/article/five-advanced-pytest-fixture-patterns)

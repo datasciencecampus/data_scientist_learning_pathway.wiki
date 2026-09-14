@@ -63,6 +63,7 @@ flowchart LR
 
 [YouTube: Exploratory Data Analysis with Python](https://www.youtube.com/watch?v=6FDqRtEPyQI) - Practical walkthrough of EDA workflow.
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## Data Fundamentals
@@ -83,6 +84,7 @@ flowchart LR
 
 [Real Python: Reading and Writing CSV Files](https://realpython.com/python-csv/) - Working with common data formats.
 
+<a id="working"></a>
 # 🟩 Working
 
 ## SQL Fundamentals for Data Analysis
@@ -115,6 +117,7 @@ flowchart LR
 
 [PySpark Basics](https://spark.apache.org/docs/latest/api/python/) - Distributed data processing.
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 ## Advanced Data Integration
@@ -147,6 +150,7 @@ flowchart LR
 
 [PySpark SQL and DataFrame API](https://spark.apache.org/docs/latest/sql-programming-guide.html) - Distributed SQL analysis.
 
+<a id="expert"></a>
 # 🟪 Expert
 
 ## Building Analytical Products

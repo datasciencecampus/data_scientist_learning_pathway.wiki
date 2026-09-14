@@ -74,6 +74,7 @@ Statistical work at ONS must adhere to organisational standards and ethical prin
 * Consider impacts of statistical findings on different groups
 * See [Data Knowledge Hub](https://officenationalstatistics.sharepoint.com/sites/onswiki/SitePages/Data-Knowledge-Hub.aspx) for ONS-specific statistical governance
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## Basic Probability and Distributions
@@ -92,6 +93,7 @@ Understanding probability and common distributions is essential for all statisti
 
 [Article: Exploratory Data Analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) - Overview of EDA concepts.
 
+<a id="working"></a>
 # 🟩 Working
 
 ## Hypothesis Testing
@@ -116,6 +118,7 @@ Understanding probability and common distributions is essential for all statisti
 
 [Article: Parametric vs Non-parametric Tests](https://www.scribbr.com/statistics/parametric-tests/) - When to use which test.
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 ## Bayesian Statistics
@@ -140,6 +143,7 @@ Understanding probability and common distributions is essential for all statisti
 
 [Statsmodels Documentation](https://www.statsmodels.org/) - Statistical modeling in Python.
 
+<a id="expert"></a>
 # 🟪 Expert
 
 ## Advanced Statistical Topics

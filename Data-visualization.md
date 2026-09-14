@@ -66,6 +66,7 @@ flowchart LR
 
 [DAPCats Wiki](https://gitlab-app-l-01/DAP_CATS/cdp-guidance-wiki/-/wikis/home) - ONS data platform resources including visualization best practices and tools (requires VPN access).
 
+<a id="awareness"></a>
 # 🟦 Awareness
 
 ## Visualization Fundamentals
@@ -86,6 +87,7 @@ flowchart LR
 
 [YouTube: Misleading Graphs](https://www.youtube.com/watch?v=E91bGT9Z5D8) - Understanding how visualizations can mislead.
 
+<a id="working"></a>
 # 🟩 Working
 
 ## Static Visualization with Python
@@ -118,6 +120,7 @@ flowchart LR
 
 [YouTube: Data Storytelling](https://www.youtube.com/watch?v=qrJVUlBISEw) - Technique for effective communication.
 
+<a id="practitioner"></a>
 # 🟨 Practitioner
 
 ## Interactive Visualization
@@ -162,6 +165,7 @@ flowchart LR
 
 [WCAG Guidelines](https://www.w3.org/WAI/tutorials/images/decision-tree/) - Web accessibility standards.
 
+<a id="expert"></a>
 # 🟪 Expert
 
 ## Advanced Interactive Systems
