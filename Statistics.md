@@ -1,5 +1,7 @@
 # Statistics
 
+> [Back to pathway](Home) | [Awareness](#awareness) | [Working](#working) | [Practitioner](#practitioner) | [Expert](#expert)
+
 Statistics involves applying mathematical and probabilistic methods to data to understand patterns, make inferences, and validate hypotheses about populations based on samples.
 
 ## Cross-References

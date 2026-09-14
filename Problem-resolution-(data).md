@@ -1,5 +1,7 @@
 # Problem Resolution (Data)
 
+> [Back to pathway](Home) | [Awareness](#awareness) | [Working](#working) | [Practitioner](#practitioner) | [Expert](#expert)
+
 Problem resolution involves identifying, analyzing, and solving data-related problems and challenges that arise during projects. This includes debugging issues, troubleshooting data quality problems, resolving production incidents, and working within Agile methodologies to deliver solutions.
 
 * **Awareness**: Show understanding of problem-solving approaches, debugging techniques, and how to approach data-related issues systematically.

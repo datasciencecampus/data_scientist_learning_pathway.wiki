@@ -1,5 +1,7 @@
 # Agentic Programming
 
+> [Back to pathway](Home) | [Awareness](#awareness) | [Working](#working) | [Practitioner](#practitioner) | [Expert](#expert)
+
 Agentic programming involves developing autonomous systems and AI agents that can perceive their environment, make decisions, take actions, and adapt based on feedback. This includes working with large language models (LLMs), building agent frameworks, and creating systems that operate with minimal human intervention.
 
 * **Awareness**: Show understanding of autonomous agents, LLMs, and basic agent architectures; understand when agentic approaches are appropriate.

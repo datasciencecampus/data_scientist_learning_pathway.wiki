@@ -1,5 +1,7 @@
 # Data Visualization
 
+> [Back to pathway](Home) | [Awareness](#awareness) | [Working](#working) | [Practitioner](#practitioner) | [Expert](#expert)
+
 Data visualization involves creating visual representations of data to communicate insights, patterns, and findings effectively to diverse audiences. This includes static visualizations, interactive dashboards, and visual design principles.
 
 * **Awareness**: Show understanding of visualization principles, common chart types, and when to use different visualization approaches.

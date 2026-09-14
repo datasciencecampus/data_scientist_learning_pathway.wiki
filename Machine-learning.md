@@ -1,5 +1,7 @@
 # Machine Learning
 
+> [Back to pathway](Home) | [Awareness](#awareness) | [Working](#working) | [Practitioner](#practitioner) | [Expert](#expert)
+
 Machine learning involves developing algorithms and models that learn patterns from data to make predictions, classifications, or recommendations without being explicitly programmed. This includes supervised learning, unsupervised learning, model evaluation, and deployment.
 
 * **Awareness**: Show understanding of machine learning fundamentals, different types of algorithms, and when machine learning is appropriate to use.

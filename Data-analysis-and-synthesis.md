@@ -1,5 +1,7 @@
 # Data Analysis and Synthesis
 
+> [Back to pathway](Home) | [Awareness](#awareness) | [Working](#working) | [Practitioner](#practitioner) | [Expert](#expert)
+
 Data analysis and synthesis involves examining, transforming, and interpreting data to uncover patterns, insights, and evidence that inform decision-making. This includes exploratory data analysis, data cleaning, integration of multiple data sources, and communicating findings.
 
 * **Awareness**: Show understanding of data analysis fundamentals, basic data cleaning techniques, and how to interpret simple statistical summaries.

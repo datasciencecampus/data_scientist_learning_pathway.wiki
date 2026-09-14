@@ -1,5 +1,7 @@
 # Experimental Design
 
+> [Back to pathway](Home) | [Awareness](#awareness) | [Working](#working) | [Practitioner](#practitioner) | [Expert](#expert)
+
 Experimental design involves planning and conducting experiments—including A/B tests, randomized controlled trials, and causal inference studies—to rigorously test hypotheses and evaluate the impact of changes. This includes designing experiments, analyzing results, and drawing valid conclusions.
 
 ## Cross-References
