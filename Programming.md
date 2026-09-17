@@ -35,7 +35,7 @@ flowchart LR
 | Green | **Working** | Apply the skill with support |
 | Amber | **Practitioner** | Work independently and share knowledge |
 | Purple | **Expert** | Lead, guide, and set best practice |
-
+* [DAP CATS: Coding as a team](https://officenationalstatistics.sharepoint.com/sites/anstanpi/CATS/Forms/AllItems.aspx?id=%2Fsites%2Fanstanpi%2FCATS%2FTraining%20and%20Guidance%2FRecorded%5Fpresentations%2FSpark%5Fat%5Fthe%5FONS%5FMarch%5F2022%2FCoding%20as%20a%20team%20%2D%20adopting%20best%20practice%20using%20Spark%2C%20R%2C%20Git%20and%20DAP&p=true&ct=1658139978159&or=Teams%2DHL&ga=1)
 If you are looking for some beginners tutorials on using Python please have a look at [Data analysis and synthesis](https://github.com/MichaelaLawrenceONS/test_wiki/wiki/Data-analysis-and-synthesis) awareness.
 
 If you are looking for training that leads to [certification on GCP](https://cloud.google.com/learn/certification?hl=en) you may be able to take part in the Google Get Certified Program. 
@@ -139,5 +139,5 @@ At working level you may already be familiar with some [Python design patterns](
 <a id="practitioner"></a>
 # 🟨 Practitioner
 
-[DAP CATS: Coding as a team](../../../anstanpi/CATS/Forms/AllItems.aspx?id=%2Fsites%2Fanstanpi%2FCATS%2FTraining%20and%20Guidance%2FRecorded%5Fpresentations%2FSpark%5Fat%5Fthe%5FONS%5FMarch%5F2022%2FCoding%20as%20a%20team%20%2D%20adopting%20best%20practice%20using%20Spark%2C%20R%2C%20Git%20and%20DAP&p=true&ct=1658139978159&or=Teams%2DHL&ga=1)
+[DAP CATS: Coding as a team](https://officenationalstatistics.sharepoint.com/sites/anstanpi/CATS/Forms/AllItems.aspx?id=%2Fsites%2Fanstanpi%2FCATS%2FTraining%20and%20Guidance%2FRecorded%5Fpresentations%2FSpark%5Fat%5Fthe%5FONS%5FMarch%5F2022%2FCoding%20as%20a%20team%20%2D%20adopting%20best%20practice%20using%20Spark%2C%20R%2C%20Git%20and%20DAP&p=true&ct=1658139978159&or=Teams%2DHL&ga=1)
  
