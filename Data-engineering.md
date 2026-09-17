@@ -46,14 +46,14 @@ flowchart LR
 
 ## Resources
 
-* [Data Engineering Learning Pathway](https://github.com/ONSdigital/data_engineer_learning_pathway/wiki/) - Broader data engineering learning.
+* [Data Engineering Learning Pathway](https://github.com/ONSdigital/data_engineer_learning_pathway/wiki) - Broader data engineering learning.
 * [Government Service Standard: use data](https://www.gov.uk/service-manual/service-standard/use-data-to-improve-your-service) - Using data throughout service delivery.
 
 # Practitioner
 
 ## Resources
 
-* [Data Engineering Learning Pathway](../data%20engineering/data_engineer_learning_pathway.wiki/Home.md) - Engineering practices and technologies.
+* [Data Engineering Learning Pathway](https://github.com/ONSdigital/data_engineer_learning_pathway/wiki) - Engineering practices and technologies.
 * [The Turing Way](https://the-turing-way.netlify.app/reproducible-research/overview/overview.html) - Reproducible and collaborative data work.
 
 # Expert

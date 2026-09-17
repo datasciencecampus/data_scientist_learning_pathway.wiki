@@ -112,7 +112,7 @@ The pathway is organised around the current [GDD data scientist profile](https:/
 | GDD capability | Pathway coverage |
 | --- | --- |
 | Applied maths, statistics and scientific practices | [Statistics](Statistics), [Data Analysis and Synthesis](Data-analysis-and-synthesis), [Data Visualization](Data-visualization), and [Experimental Design](Experimental-design) |
-| Data engineering | [Data Engineering](Data-engineering) |
+| Data engineering | [Data Engineering](https://github.com/ONSdigital/data_engineer_learning_pathway/wiki) |
 | Data ethics and privacy | [Data Ethics and Privacy](Data-ethics-and-privacy) |
 | Data science innovation | [Data Visualization](Data-visualization), [Machine Learning](Machine-learning), and [Agentic Programming](Agentic-programming) |
 | Delivering business impact | [Delivering Business Impact](Delivering-business-impact) |
@@ -143,7 +143,7 @@ Several of these skills overlap with other data and digital professions. As such
 * **Data Analysis and Synthesis** - Shared foundational skill with data engineering and analytics
 * **Problem Resolution** - Relevant across all technical professions
 
-If you are interested in related professions, please see the [Data Engineering Learning Pathway](../data%20engineering/data_engineer_learning_pathway.wiki/Home.md) and other professional development resources linked in the introduction above.
+If you are interested in related professions, please see the [Data Engineering Learning Pathway](https://github.com/ONSdigital/data_engineer_learning_pathway/wiki) and other professional development resources linked in the introduction above.
 
 ## Key ONS Resources
 
